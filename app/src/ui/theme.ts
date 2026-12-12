@@ -1,0 +1,47 @@
+import { StyleSheet } from "react-native";
+export const colors = {
+  paper: "#FFFDF6",
+  white: "#FFFFFF",
+  ink: "#25232B",
+  muted: "#686573",
+  blue: "#555CCD",
+  coral: "#E95940",
+  lilac: "#E9E7FF",
+  mint: "#D6EFE2",
+  butter: "#FFF0B9",
+  line: "#E5DFD5",
+  red: "#A33440",
+};
+export const shared = StyleSheet.create({
+  page: { flex: 1, backgroundColor: colors.paper },
+  body: { fontSize: 16, lineHeight: 25, color: colors.ink },
+  muted: { fontSize: 13, lineHeight: 20, color: colors.muted },
+  title: { fontSize: 29, fontFamily: "Nunito_800ExtraBold", color: colors.ink },
+  button: {
+    minHeight: 48,
+    paddingVertical: 12,
+    paddingHorizontal: 18,
+    borderRadius: 25,
+    backgroundColor: colors.coral,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  buttonText: { fontSize: 16, fontWeight: "600", color: colors.white },
+  input: {
+    color: colors.ink,
+    backgroundColor: colors.white,
+    borderColor: colors.line,
+    borderWidth: 1,
+    borderRadius: 14,
+    padding: 14,
+    fontSize: 16,
+    minHeight: 50,
+  },
+  section: { gap: 12, marginBottom: 28 },
+  row: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 12,
+  },
+});

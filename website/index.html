@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BeMe — Becoming Me</title>
+    <link rel="icon" href="assets/icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="story.js"></script>
+  </head>
+  <body>
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M4 12h16m-7-7 7 7-7 7" />
+      </symbol>
+    </svg>
+    <header>
+      <a class="logo" href="#hello"><img alt="" src="assets/icon.svg" />BeMe</a>
+      <nav>
+        <a href="#why">The problem</a><a href="#memory">Memory graph</a
+        ><a href="#agent">The agent</a><a href="#features">Features</a>
+      </nav>
+      <a class="demo" href="#demo"
+        ><svg viewBox="0 0 24 24">
+          <path fill="currentColor" d="M6 3v18l15-9z" /></svg
+        >Live demo</a
+      >
+    </header>
+    <main>
+      <section id="hello">
+        <div>
+          <div class="presenter"><strong>Shibu Joseph</strong> · Software Engineer</div>
+          <h1>
+            Becoming<br />Me.<svg class="heart" viewBox="0 0 120 100">
+              <path
+                d="M60 91C42 73-9 52 9 21Q26-6 55 29C88-34 162 23 60 91Z"
+                fill="#ff8874"
+                stroke="#292734"
+                stroke-width="6"
+              />
+              <path
+                d="M78 22q9-6 16 2"
+                stroke="white"
+                stroke-width="6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </h1>
+          <p>
+            A personal AI companion that remembers your days, spots patterns and
+            helps you take one small step.
+          </p>
+          <a class="primary" href="#why"
+            >Start the story <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+        <img
+          class="hero"
+          src="assets/hello.svg"
+          alt="BeMe’s paper companion waves between a heart and an open book."
+        />
+      </section>
+      <section id="why" hidden>
+        <div>
+          <h2>A year went by. What changed in me?</h2>
+          <p>
+            I remember the goals I set in January. By December, I can tell you
+            which ones I reached. I struggle to explain why.
+          </p>
+          <p class="question">
+            Did my priorities change? What did I keep doing without noticing?
+            When did I start believing I couldn’t do it?
+          </p>
+        </div>
+        <div class="year">
+          <article>
+            <b>January 2026</b>“This is the year I get healthier and change
+            careers. I’ve got a plan.”
+          </article>
+          <div class="missing">
+            <svg aria-hidden="true" viewBox="0 0 60 126">
+              <path
+                d="M31 4C-32 40 101 78 27 121"
+                fill="none"
+                stroke="#555ccd"
+                stroke-dasharray="5 6"
+                stroke-width="3"
+              />
+              <circle cx="31" cy="5" r="5" />
+              <circle cx="27" cy="120" r="5" />
+            </svg>
+            <div>
+              <b>What happened in between?</b>Hundreds of small decisions,
+              setbacks and quiet wins fade from memory.
+            </div>
+          </div>
+          <article>
+            <b>December 2026</b>“I cook most days now. I stopped applying for
+            jobs. Was I really just lazy?”
+          </article>
+        </div>
+      </section>
+      <section id="memory" hidden>
+        <div>
+          <h2>One year, many connections.</h2>
+          <p>
+            Relate connects goals, feelings and actions to dated messages on
+            your phone. Follow a thread to see what helped or got in the way.
+          </p>
+          <aside id="source" aria-live="polite"></aside>
+          <div class="hint">Select a memory to explore this example.</div>
+        </div>
+        <div class="graph" aria-label="Illustrative year of connected memories">
+          <svg viewBox="0 0 500 450" aria-hidden="true"></svg>
+        </div>
+      </section>
+      <section id="agent" hidden>
+        <div>
+          <h2>How BeMe thinks.</h2>
+          <p>
+            <a
+              href="https://microsoft.github.io/FreeHand/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Microsoft FreeHand ↗</a
+            >
+            inspired our minimal harness. Strong models can choose their own
+            strategy. BeMe replaces FreeHand’s shell with seven scoped tools and
+            keeps two core ideas — model-managed memory and a usage meter.
+          </p>
+          <div id="steps"></div>
+        </div>
+        <div class="panel">
+          <img src="assets/icon.svg" alt="" /><strong
+            >“Why did I stop applying for jobs?”</strong
+          >
+          <div class="loop">
+            <span><b>OpenRouter</b>Model</span><i>⇄</i
+            ><span><b>AgentRunner</b>TypeScript</span><i>⇄</i
+            ><span><b>Relate</b>On phone</span>
+          </div>
+          <div id="trace" aria-live="polite"></div>
+        </div>
+      </section>
+      <section id="features" hidden>
+        <div>
+          <h2>One day at a time.</h2>
+          <p>
+            Start with a short introduction. Then talk to BeMe whenever you have
+            a moment.
+          </p>
+          <div id="choices"></div>
+        </div>
+        <div class="phoneWrap">
+          <div class="phone">
+            <div class="speaker"></div>
+            <div id="preview" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+      <section id="demo" hidden>
+        <div>
+          <h2>Let’s try it on the phone.</h2>
+          <p>
+            Tell BeMe about a moment from today. Open a new chat and see what it
+            can remember.
+          </p>
+          <a class="primary" href="#hello">Back to the start</a>
+        </div>
+        <div class="diary">
+          <article>
+            <b>Tell BeMe</b>“I felt drained after work, but I read two pages at
+            lunch.”
+          </article>
+          <article>
+            <b>Ask in a new chat</b>“When did I read today? How did I feel after
+            work?”
+          </article>
+          <article>
+            <b>Check the memory</b>Open the graph and trace the answer back to
+            your words.
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="progress">
+        <span id="count" aria-live="polite"></span>
+        <div id="dots"></div>
+      </div>
+      <div class="controls">
+        <button id="full" title="Fullscreen (F)" aria-label="Toggle fullscreen">
+          <svg viewBox="0 0 24 24">
+            <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5" />
+          </svg></button
+        ><button id="prev" aria-label="Previous slide">
+          <svg><use href="#arrow" /></svg></button
+        ><button id="next" aria-label="Next slide">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </footer>
+  </body>
+</html>

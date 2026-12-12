@@ -1,0 +1,10 @@
+{
+  "platforms": ["android", "apple"],
+  "apple": {
+    "podspecPath": ["ios/BemeGraph.podspec"],
+    "modules": ["BemeGraphModule"]
+  },
+  "android": {
+    "modules": ["dev.beme.graph.BemeGraphModule"]
+  }
+}
